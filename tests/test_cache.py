@@ -234,7 +234,6 @@ def test_cache_stamp_with_hash() -> None:
         assert not stamp.expired()
 
 
-
 def test_cacher_save_is_atomic(tmp_path) -> None:
     """
     A save that stops part way through must not damage the existing cache.
